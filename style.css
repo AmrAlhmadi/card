@@ -1,0 +1,30 @@
+.card{
+display: flex;
+justify-content: space-around;
+padding: 20px;
+width: 600px;
+margin-inline: auto;
+background-color: #ddebf8;
+border-bottom: 5px solid #d8cefe;
+}
+.avatar{
+width: 200px;
+
+}
+.data{
+
+text-align: center;
+
+}
+.data p{
+font-size:25px ;
+
+}
+.data h4{
+font-size: 25px;
+
+}
+
+
+
+}
